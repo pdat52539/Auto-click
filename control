@@ -1,0 +1,9 @@
+Package: com.yourname.autoclicker
+Name: AutoClicker
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Simple auto-click tweak, toggle via Darwin notification and a preferences plist.
+Maintainer: YourName
+Author: YourName
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 12.0)
